@@ -29,6 +29,10 @@
     <packaging>jar</packaging>
 
     <dependencies>
+        <dependency>
+            <groupId>io.swagger.core.v3</groupId>
+            <artifactId>swagger-annotations-jakarta</artifactId>
+        </dependency>
         <!-- DEPOT -->
         <dependency>
             <groupId>org.finos.legend.depot</groupId>
