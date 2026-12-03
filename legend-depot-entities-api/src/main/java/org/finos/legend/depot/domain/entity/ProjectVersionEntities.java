@@ -17,6 +17,8 @@ package org.finos.legend.depot.domain.entity;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
+import io.swagger.v3.oas.annotations.media.ArraySchema;
+import io.swagger.v3.oas.annotations.media.Schema;
 import org.apache.commons.lang3.builder.EqualsBuilder;
 import org.apache.commons.lang3.builder.HashCodeBuilder;
 import org.finos.legend.depot.domain.VersionedData;
@@ -32,6 +34,7 @@ public class ProjectVersionEntities extends VersionedData
     private boolean versionedEntity;
 
     @JsonProperty
+    @ArraySchema(schema = @Schema(implementation = Object.class))
     private List<Entity> entities;
 
     public ProjectVersionEntities()
