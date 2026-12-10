@@ -104,8 +104,8 @@
 
         <!-- Legend dependency versions -->
         <legend.shared.version>1.0.7</legend.shared.version>
-        <legend.engine.version>5.3.1</legend.engine.version>
-        <legend.sdlc.version>1.1.0</legend.sdlc.version>
+        <legend.engine.version>5.5.2</legend.engine.version>
+        <legend.sdlc.version>1.2.0</legend.sdlc.version>
 
 
         <!-- Dependency versions -->
